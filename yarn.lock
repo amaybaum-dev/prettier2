@@ -7254,7 +7254,7 @@ __metadata:
     url-or-path: 2.1.0
     vnopts: 2.0.0
     wcwidth: 1.0.1
-    yaml-unist-parser: 2.0.1
+    yaml-unist-parser: 2.0.2
   bin:
     prettier: ./bin/prettier.cjs
   languageName: unknown
@@ -8381,7 +8381,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.3.0, tslib@npm:^2.4.0, tslib@npm:^2.6.0, tslib@npm:^2.6.2":
+"tslib@npm:^2.3.0, tslib@npm:^2.6.0, tslib@npm:^2.6.2":
   version: 2.6.2
   resolution: "tslib@npm:2.6.2"
   checksum: 329ea56123005922f39642318e3d1f0f8265d1e7fcb92c633e0809521da75eeaca28d2cf96d7248229deb40e5c19adf408259f4b9640afd20d13aecc1430f3ad
@@ -8973,21 +8973,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yaml-unist-parser@npm:2.0.1":
-  version: 2.0.1
-  resolution: "yaml-unist-parser@npm:2.0.1"
+"yaml-unist-parser@npm:2.0.2":
+  version: 2.0.2
+  resolution: "yaml-unist-parser@npm:2.0.2"
   dependencies:
-    lines-and-columns: ^2.0.3
-    tslib: ^2.4.0
-    yaml: ^1.10.0
-  checksum: 89d542046a502ecb14eed8ffc16d520bf41ccb8525b16e4c29c184d787cf3df047d5f9efa4eb669c9c3bd3e6178202681cee35ea5c832f761a130db16b75f638
+    yaml: ^1.10.2
+  checksum: 215fb01ac1b087016ca6eafd08c2ab59fc1647207b5f02d3a2da4c50d87e86d92ed057686dc1b0da46031de7911e46c17e84ecf88197fc2c9a197869eae17c5f
   languageName: node
   linkType: hard
 
-"yaml@npm:^1.10.0":
-  version: 1.10.2
-  resolution: "yaml@npm:1.10.2"
-  checksum: ce4ada136e8a78a0b08dc10b4b900936912d15de59905b2bf415b4d33c63df1d555d23acb2a41b23cf9fb5da41c256441afca3d6509de7247daa062fd2c5ea5f
+"yaml@npm:^1.10.2":
+  version: 1.10.3
+  resolution: "yaml@npm:1.10.3"
+  checksum: 6a2dd3582f4fbcc8d0e32dc26d1a42f72a901eb6ae8fad616bd720514b11a53a64eabc21dba97fbcd951c7c0e1963502313789d93a753e7786e7452376498be5
   languageName: node
   linkType: hard
 
